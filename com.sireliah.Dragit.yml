@@ -28,8 +28,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/protocolbuffers/protobuf.git
-        commit: e59364c38e10de3686a3305ff11fbfc59a10dbd8
-        tag: v35.0
+        commit: cd9ea386b0feb3983d4e9ea59bd5c07bd36f8183
+        tag: v37.1
         x-checker-data:
           type: json
           url: https://api.github.com/repos/protocolbuffers/protobuf/releases/latest
